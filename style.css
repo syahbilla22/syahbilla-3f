@@ -1,0 +1,168 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    
+}
+
+/* GRID UTAMA */
+body {
+    display: grid;
+    grid-template-columns: 230px 1fr;
+    grid-template-rows: 70px 1fr;
+    grid-template-areas:
+        "header header"
+        "sidebar main";
+    height: 100vh;
+    background: #f2f6fc;
+}
+
+/* HEADER */
+header.pertama {
+    grid-area: header;
+    background: #8bcbf5;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2px solid #d6dae2;
+}
+
+header.pertama h1 {
+    font-size: 20px;
+    color: #0d3e8e;
+}
+
+header.pertama input {
+    padding: 10px 10px;
+    border: 1px solid #c5ccdb;
+    border-radius: 8px;
+    width: 300px;
+}
+
+
+nav.kedua {
+    grid-area: sidebar;
+    background: #0a47a1;
+    color: white;
+    height: 100%;
+    padding-top: 25px;
+}
+
+nav.kedua ul {
+    list-style: none;
+}
+
+nav.kedua li {
+    padding: 20px 20px;
+    cursor: pointer;
+}
+
+nav.kedua li:hover {
+    background: rgba(255,255,255,0.15);
+}
+
+nav.kedua li.active {
+    background: #0e63d1;
+    font-weight: bold;
+}
+
+/* MAIN */
+main.ketiga {
+    grid-area: main;
+    padding: 25px;
+    overflow-y: auto;
+    background-color: #8bcbf5;
+}
+
+
+.welcome {
+    background: #0347ad;;
+    padding: 25px;
+    border-radius: 10px;
+    color: white;
+    margin-bottom: 15px;
+    display: grid;
+    grid-template-columns: 2fr 100px;
+    align-items: center;
+    
+}
+
+.welcome img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+
+/* GRID KONTEN TENGAH */
+.grid-isi {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 25px;
+    margin-bottom: 30px;
+  
+}
+.keempat{
+    background-color: #f1f1f1d7;
+    border-radius: 10px;
+    padding: 20px;
+    
+}
+/* CARD UTAMA (Statistik) */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.06);
+}
+
+/* CARD KECIL (Progres, Aktivitas, Lampiran) */
+.kelima{
+    background-color: #f1f1f1d7;
+    border-radius: 10px;
+    padding: 20px;
+}
+.activity-card  {
+    background: #b1d8ff;
+    padding: 14px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    margin-bottom: 12px;
+}
+
+.activity-card .title {
+    font-weight: bold;
+    color: #0a3d87;
+}
+
+.activity-card .date {
+    font-size: 14px;
+    color: #585f6f;
+}
+.keenam{
+    background-color: #f1f1f1d7;
+    border-radius: 10px;
+    padding: 20px;
+}
+.ketujuh{
+    background-color: #f1f1f1d7;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+/* FOOTER LAMPIRAN */
+footer.ketujuh {
+    margin-top: 10px;
+}
+
+footer.ketujuh h3 {
+    margin-bottom: 12px;
+}
+#biru{
+    color: #479ce7;
+}
+#merah{
+    color: rgb(230, 57, 80);
+}
